@@ -197,12 +197,12 @@
 
 | 导师 | 方向 | 名额与截止 |
 | --- | --- | --- |
-| 计算机系 朱文武 | 自演化世界模型、低空智能 | 1 人，**2026-12-31**，招满即止。[转载](http://www.boshihoujob.com/gxbsh/beijing/132865.html) |
-| 软件学院 高跃 | 视觉感知与理解 | 1 人，**2027-01-09**。[转载](http://www.boshihoujob.com/gxbsh/beijing/136268.html) |
+| 计算机系 朱文武 ✉️ | 自演化世界模型、低空智能 | 1 人，**2026-12-31**，招满即止。[转载](http://www.boshihoujob.com/gxbsh/beijing/132865.html) |
+| 软件学院 高跃 ✉️ | 视觉感知与理解 | 1 人，**2027-01-09**。[转载](http://www.boshihoujob.com/gxbsh/beijing/136268.html) |
 | **自动化系 鲁继文** | 计算机视觉与深度学习 | 2 人，**2027-01-10**。要求具备一定的视觉论文写作能力。[转载](http://www.boshihoujob.com/gxbsh/beijing/136785.html) |
 | 自动化系 黄高 | 语言、多模态和具身基础模型的后训练 | 2 人，2027-07-31。有顶会或期刊论文者优先。[转载](http://www.boshihoujob.com/gxbsh/beijing/135980.html) |
 | 清华 SIGS 陈鑫磊（深圳） | 智能感知、具身智能、无人系统 | 1 人，2027-10-29，接受即将获得博士学位者。[转载](http://www.boshihoujob.com/gxbsh/guangdong/135978.html) |
-| **软件学院 丁贵广** | 多模态、视觉基础模型、VLA | 1 人，2027-11-08，未列论文门槛。[转载](http://www.boshihoujob.com/gxbsh/beijing/136274.html) |
+| **软件学院 丁贵广** ✉️ | 多模态、视觉基础模型、VLA | 1 人，2027-11-08，未列论文门槛。[转载](http://www.boshihoujob.com/gxbsh/beijing/136274.html) |
 
 **长期招募或未列截止日期**
 
